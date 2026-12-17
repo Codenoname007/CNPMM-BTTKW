@@ -1,0 +1,25 @@
+{
+  "name": "it-training-center-backend",
+  "version": "1.0.0",
+  "description": "Backend API cho Trung tâm Đào tạo Tin học sử dụng Node.js và Express",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "courses",
+    "render"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
